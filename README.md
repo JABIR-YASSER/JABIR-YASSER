@@ -2,42 +2,60 @@
 
 **Computer Engineering Student | Full-Stack Developer**
 
-I am a Computer Engineering student interested in software development and modern web technologies. I enjoy building web applications, exploring new technologies, and developing practical solutions.
+---
 
-My main areas of interest are backend development, frontend engineering, and software architecture.
+## About
 
-## Technologies
+Computer Engineering student passionate about software development and building modern web applications.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,nodejs,express,python,java,c,mysql,mongodb,git,github,linux" />
+Interested in full-stack development, software architecture, and database management. I enjoy learning new technologies and turning ideas into practical software solutions.
+
+## Tech Stack
+
+**Languages**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,js,ts,python,java,c" />
+</p>
+
+**Frontend**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
+
+**Backend & Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,mysql,mongodb" />
+</p>
+
+**Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
 </p>
 
 ## Selected Projects
 
-- **RetraitePro** — A digital platform built with Laravel, React, TypeScript, and Inertia.js.
-- **GRH-System** — A human resources management application.
-- **Koala AI** — An AI-powered chatbot integrating Google's Gemini API.
-- **Car Rental System** — A web application for vehicle rental management.
-- **Portail Santé CMSS** — A healthcare management platform.
+| Project | Description | Technologies |
+|---|---|---|
+| **RetraitePro** | Digital platform for retirees | Laravel, React, TypeScript |
+| **GRH-System** | Human resources management system | Laravel, MySQL |
+| **Koala AI** | AI-powered conversational application | JavaScript, Gemini API |
+| **Car Rental System** | Vehicle rental management platform | React, Node.js, MySQL |
+| **Portail Santé CMSS** | Regional healthcare management platform | Laravel, MySQL |
 
-## GitHub Statistics
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=JABIR-YASSER&show_icons=true&hide_border=true&theme=default" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JABIR-YASSER&layout=compact&hide_border=true&theme=default" />
-</p>
+## GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JABIR-YASSER&hide_border=true&theme=default" />
+  <img src="https://streak-stats.demolab.com?user=JABIR-YASSER&hide_border=true&theme=transparent" />
 </p>
 
 ## Connect
 
 <p align="center">
-  <a href="https://github.com/JABIR-YASSER">GitHub</a> |
+  <a href="https://github.com/JABIR-YASSER">GitHub</a>
+  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/jabir-yasser-73a0b5228">LinkedIn</a>
-</p>
-
-<p align="center">
-  <i>Learning, building, and improving.</i>
 </p>
